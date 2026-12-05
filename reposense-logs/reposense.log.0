@@ -1,0 +1,209 @@
+Dec 05, 2026 4:56:06 AM reposense.system.LogsManager addFileHandler
+INFO: Log temp folder has been successfully created
+Dec 05, 2026 4:56:07 AM reposense.parser.ReportConfigYamlParser parse
+INFO: Parsing report-config.yaml file...
+Dec 05, 2026 4:56:07 AM reposense.parser.ArgsParser addReportConfigToBuilder
+WARNING: Error parsing report-config.yaml: ./configs/report-config.yaml (No such file or directory)
+./configs/report-config.yaml Ignoring the report config provided.
+Dec 05, 2026 4:56:07 AM reposense.parser.CsvParser validateHeader
+INFO: Parsed header of CSV file, repo-config.csv, and recognized columns: Ignore Standalone Config,  Repository's Location,  Skip Ignored File Analysis,  Branch,  Shallow Cloning,  File formats,  Ignore Glob List,  Ignore Authors List,  Find Previous Authors,  File Size Limit,  Ignore File Size Limit,  Ignore Commits List
+Dec 05, 2026 4:56:07 AM reposense.git.GitConfig getGlobalGitLfsConfig
+WARNING: Could not get global git lfs config
+java.lang.RuntimeException: reposense.system.CommandRunnerProcessException: Error returned from command git config --global --list on path . :
+fatal: unable to read config file '/home/runner/.gitconfig': No such file or directory
+
+	at reposense.system.CommandRunner.runCommand(CommandRunner.java:23)
+	at reposense.git.GitConfig.getGitGlobalConfig(GitConfig.java:90)
+	at reposense.git.GitConfig.getGlobalGitLfsConfig(GitConfig.java:44)
+	at reposense.RepoSense.main(RepoSense.java:87)
+Caused by: reposense.system.CommandRunnerProcessException: Error returned from command git config --global --list on path . :
+fatal: unable to read config file '/home/runner/.gitconfig': No such file or directory
+
+	at reposense.system.CommandRunnerProcess.waitForProcess(CommandRunnerProcess.java:46)
+	at reposense.system.CommandRunner.runCommand(CommandRunner.java:21)
+	... 3 more
+
+Dec 05, 2026 4:56:07 AM reposense.report.RepoCloner spawnCloneProcess
+INFO: Cloning in parallel from https://github.com/CS2103DE-Group-2/restaurant-review...
+Dec 05, 2026 4:56:07 AM reposense.report.RepoCloner spawnCloneProcess
+INFO: Cloning in parallel from https://github.com/tPJustinCheran/minesweeper...
+Dec 05, 2026 4:56:07 AM reposense.report.RepoCloner spawnCloneProcess
+INFO: Cloning in parallel from https://github.com/Muzhou-exe/ProcessGuard...
+Dec 05, 2026 4:56:07 AM reposense.report.RepoCloner spawnCloneProcess
+INFO: Cloning in parallel from https://github.com/NUS-CS2103DE-Team9/tp...
+Dec 05, 2026 4:56:07 AM reposense.report.RepoCloner waitForCloneProcess
+INFO: Waiting for cloning of https://github.com/NUS-CS2103DE-Team9/tp to complete...
+Dec 05, 2026 4:56:07 AM reposense.report.RepoCloner waitForCloneProcess
+INFO: Waiting for cloning of https://github.com/tPJustinCheran/minesweeper to complete...
+Dec 05, 2026 4:56:07 AM reposense.report.RepoCloner waitForCloneProcess
+INFO: Waiting for cloning of https://github.com/Muzhou-exe/ProcessGuard to complete...
+Dec 05, 2026 4:56:07 AM reposense.report.RepoCloner waitForCloneProcess
+INFO: Waiting for cloning of https://github.com/CS2103DE-Group-2/restaurant-review to complete...
+Dec 05, 2026 4:56:07 AM reposense.report.RepoCloner waitForCloneProcess
+INFO: Cloning of https://github.com/Muzhou-exe/ProcessGuard completed!
+Dec 05, 2026 4:56:07 AM reposense.report.RepoCloner spawnCloneProcess
+INFO: Cloning in parallel from https://github.com/nus-cs2103de-ay2526s2-grp6/tp...
+Dec 05, 2026 4:56:07 AM reposense.report.RepoCloner waitForCloneProcess
+INFO: Waiting for cloning of https://github.com/nus-cs2103de-ay2526s2-grp6/tp to complete...
+Dec 05, 2026 4:56:07 AM reposense.report.ReportGenerator analyzeRepos
+INFO: [1/9] Analyzing https://github.com/Muzhou-exe/ProcessGuard (main)...
+Dec 05, 2026 4:56:07 AM reposense.report.ReportGenerator updateRepoConfig
+INFO: https://github.com/Muzhou-exe/ProcessGuard (main) does not contain a standalone config file.
+Dec 05, 2026 4:56:07 AM reposense.report.ReportGenerator updateAuthorList
+INFO: https://github.com/Muzhou-exe/ProcessGuard (main) has no authors specified, using all authors by default.
+Dec 05, 2026 4:56:07 AM reposense.authorship.FileInfoExtractor extractTextFileInfos
+INFO: Extracting relevant file info from https://github.com/Muzhou-exe/ProcessGuard (main)...
+Dec 05, 2026 4:56:08 AM reposense.report.RepoCloner waitForCloneProcess
+INFO: Cloning of https://github.com/NUS-CS2103DE-Team9/tp completed!
+Dec 05, 2026 4:56:08 AM reposense.report.RepoCloner waitForCloneProcess
+INFO: Cloning of https://github.com/nus-cs2103de-ay2526s2-grp6/tp completed!
+Dec 05, 2026 4:56:08 AM reposense.report.RepoCloner spawnCloneProcess
+INFO: Cloning in parallel from https://github.com/jimmy-neu/CS2103DE-TP-Group-4...
+Dec 05, 2026 4:56:08 AM reposense.report.ReportGenerator analyzeRepos
+INFO: [2/9] Analyzing https://github.com/NUS-CS2103DE-Team9/tp (master)...
+Dec 05, 2026 4:56:08 AM reposense.report.RepoCloner waitForCloneProcess
+INFO: Waiting for cloning of https://github.com/jimmy-neu/CS2103DE-TP-Group-4 to complete...
+Dec 05, 2026 4:56:08 AM reposense.report.RepoCloner spawnCloneProcess
+INFO: Cloning in parallel from https://github.com/JobApplications-Tracker/JobApps-Tracker...
+Dec 05, 2026 4:56:08 AM reposense.report.ReportGenerator analyzeRepos
+INFO: [3/9] Analyzing https://github.com/nus-cs2103de-ay2526s2-grp6/tp (master)...
+Dec 05, 2026 4:56:08 AM reposense.report.RepoCloner waitForCloneProcess
+INFO: Waiting for cloning of https://github.com/JobApplications-Tracker/JobApps-Tracker to complete...
+Dec 05, 2026 4:56:08 AM reposense.report.ReportGenerator updateRepoConfig
+INFO: https://github.com/nus-cs2103de-ay2526s2-grp6/tp (master) does not contain a standalone config file.
+Dec 05, 2026 4:56:08 AM reposense.report.ReportGenerator updateAuthorList
+INFO: https://github.com/nus-cs2103de-ay2526s2-grp6/tp (master) has no authors specified, using all authors by default.
+Dec 05, 2026 4:56:08 AM reposense.authorship.FileInfoExtractor extractTextFileInfos
+INFO: Extracting relevant file info from https://github.com/nus-cs2103de-ay2526s2-grp6/tp (master)...
+Dec 05, 2026 4:56:08 AM reposense.report.ReportGenerator updateRepoConfig
+INFO: https://github.com/NUS-CS2103DE-Team9/tp (master) does not contain a standalone config file.
+Dec 05, 2026 4:56:08 AM reposense.report.ReportGenerator updateAuthorList
+INFO: https://github.com/NUS-CS2103DE-Team9/tp (master) has no authors specified, using all authors by default.
+Dec 05, 2026 4:56:08 AM reposense.authorship.FileInfoExtractor extractTextFileInfos
+INFO: Extracting relevant file info from https://github.com/NUS-CS2103DE-Team9/tp (master)...
+Dec 05, 2026 4:56:09 AM reposense.commits.CommitInfoExtractor extractCommitInfos
+INFO: Extracting commits info for https://github.com/Muzhou-exe/ProcessGuard (main)...
+Dec 05, 2026 4:56:09 AM reposense.commits.CommitInfoAnalyzer analyzeCommits
+INFO: Analyzing commits info for https://github.com/Muzhou-exe/ProcessGuard (main)...
+Dec 05, 2026 4:56:09 AM reposense.report.RepoCloner waitForCloneProcess
+INFO: Cloning of https://github.com/CS2103DE-Group-2/restaurant-review completed!
+Dec 05, 2026 4:56:09 AM reposense.report.RepoCloner waitForCloneProcess
+INFO: Cloning of https://github.com/tPJustinCheran/minesweeper completed!
+Dec 05, 2026 4:56:09 AM reposense.report.RepoCloner spawnCloneProcess
+INFO: Cloning in parallel from https://github.com/MediTrack-Group8/tp...
+Dec 05, 2026 4:56:09 AM reposense.report.ReportGenerator analyzeRepos
+INFO: [4/9] Analyzing https://github.com/CS2103DE-Group-2/restaurant-review (main)...
+Dec 05, 2026 4:56:09 AM reposense.report.RepoCloner spawnCloneProcess
+INFO: Cloning in parallel from https://github.com/cs2103de-tp/MapsAroundYou...
+Dec 05, 2026 4:56:09 AM reposense.report.RepoCloner waitForCloneProcess
+INFO: Waiting for cloning of https://github.com/MediTrack-Group8/tp to complete...
+Dec 05, 2026 4:56:09 AM reposense.report.RepoCloner waitForCloneProcess
+INFO: Waiting for cloning of https://github.com/cs2103de-tp/MapsAroundYou to complete...
+Dec 05, 2026 4:56:09 AM reposense.report.ReportGenerator analyzeRepo
+INFO: Analysis of https://github.com/Muzhou-exe/ProcessGuard (main) completed!
+Dec 05, 2026 4:56:09 AM reposense.report.ReportGenerator analyzeRepos
+INFO: [5/9] Analyzing https://github.com/tPJustinCheran/minesweeper (main)...
+Dec 05, 2026 4:56:09 AM reposense.commits.CommitInfoExtractor extractCommitInfos
+INFO: Extracting commits info for https://github.com/NUS-CS2103DE-Team9/tp (master)...
+Dec 05, 2026 4:56:09 AM reposense.report.RepoCloner waitForCloneProcess
+INFO: Cloning of https://github.com/JobApplications-Tracker/JobApps-Tracker completed!
+Dec 05, 2026 4:56:09 AM reposense.commits.CommitInfoAnalyzer analyzeCommits
+INFO: Analyzing commits info for https://github.com/NUS-CS2103DE-Team9/tp (master)...
+Dec 05, 2026 4:56:10 AM reposense.report.ReportGenerator analyzeRepo
+INFO: Analysis of https://github.com/NUS-CS2103DE-Team9/tp (master) completed!
+Dec 05, 2026 4:56:10 AM reposense.report.RepoCloner waitForCloneProcess
+INFO: Cloning of https://github.com/MediTrack-Group8/tp completed!
+Dec 05, 2026 4:56:10 AM reposense.commits.CommitInfoExtractor extractCommitInfos
+INFO: Extracting commits info for https://github.com/nus-cs2103de-ay2526s2-grp6/tp (master)...
+Dec 05, 2026 4:56:10 AM reposense.report.ReportGenerator updateRepoConfig
+INFO: https://github.com/CS2103DE-Group-2/restaurant-review (main) does not contain a standalone config file.
+Dec 05, 2026 4:56:10 AM reposense.report.ReportGenerator updateAuthorList
+INFO: https://github.com/CS2103DE-Group-2/restaurant-review (main) has no authors specified, using all authors by default.
+Dec 05, 2026 4:56:10 AM reposense.authorship.FileInfoExtractor extractTextFileInfos
+INFO: Extracting relevant file info from https://github.com/CS2103DE-Group-2/restaurant-review (main)...
+Dec 05, 2026 4:56:10 AM reposense.report.ReportGenerator updateRepoConfig
+INFO: https://github.com/tPJustinCheran/minesweeper (main) does not contain a standalone config file.
+Dec 05, 2026 4:56:10 AM reposense.report.ReportGenerator updateAuthorList
+INFO: https://github.com/tPJustinCheran/minesweeper (main) has no authors specified, using all authors by default.
+Dec 05, 2026 4:56:10 AM reposense.report.ReportGenerator analyzeRepos
+INFO: [6/9] Analyzing https://github.com/JobApplications-Tracker/JobApps-Tracker (main)...
+Dec 05, 2026 4:56:10 AM reposense.authorship.FileInfoExtractor extractTextFileInfos
+INFO: Extracting relevant file info from https://github.com/tPJustinCheran/minesweeper (main)...
+Dec 05, 2026 4:56:10 AM reposense.report.RepoCloner waitForCloneProcess
+INFO: Cloning of https://github.com/jimmy-neu/CS2103DE-TP-Group-4 completed!
+Dec 05, 2026 4:56:10 AM reposense.commits.CommitInfoAnalyzer analyzeCommits
+INFO: Analyzing commits info for https://github.com/nus-cs2103de-ay2526s2-grp6/tp (master)...
+Dec 05, 2026 4:56:10 AM reposense.report.RepoCloner waitForCloneProcess
+INFO: Cloning of https://github.com/cs2103de-tp/MapsAroundYou completed!
+Dec 05, 2026 4:56:10 AM reposense.report.ReportGenerator analyzeRepo
+INFO: Analysis of https://github.com/nus-cs2103de-ay2526s2-grp6/tp (master) completed!
+Dec 05, 2026 4:56:10 AM reposense.report.ReportGenerator analyzeRepos
+INFO: [7/9] Analyzing https://github.com/MediTrack-Group8/tp (main)...
+Dec 05, 2026 4:56:10 AM reposense.report.ReportGenerator updateRepoConfig
+INFO: https://github.com/JobApplications-Tracker/JobApps-Tracker (main) does not contain a standalone config file.
+Dec 05, 2026 4:56:10 AM reposense.report.ReportGenerator updateAuthorList
+INFO: https://github.com/JobApplications-Tracker/JobApps-Tracker (main) has no authors specified, using all authors by default.
+Dec 05, 2026 4:56:10 AM reposense.authorship.FileInfoExtractor extractTextFileInfos
+INFO: Extracting relevant file info from https://github.com/JobApplications-Tracker/JobApps-Tracker (main)...
+Dec 05, 2026 4:56:10 AM reposense.report.ReportGenerator updateRepoConfig
+INFO: https://github.com/MediTrack-Group8/tp (main) does not contain a standalone config file.
+Dec 05, 2026 4:56:10 AM reposense.report.ReportGenerator updateAuthorList
+INFO: https://github.com/MediTrack-Group8/tp (main) has no authors specified, using all authors by default.
+Dec 05, 2026 4:56:10 AM reposense.authorship.FileInfoExtractor extractTextFileInfos
+INFO: Extracting relevant file info from https://github.com/MediTrack-Group8/tp (main)...
+Dec 05, 2026 4:56:11 AM reposense.commits.CommitInfoExtractor extractCommitInfos
+INFO: Extracting commits info for https://github.com/tPJustinCheran/minesweeper (main)...
+Dec 05, 2026 4:56:11 AM reposense.commits.CommitInfoAnalyzer analyzeCommits
+INFO: Analyzing commits info for https://github.com/tPJustinCheran/minesweeper (main)...
+Dec 05, 2026 4:56:11 AM reposense.report.ReportGenerator analyzeRepo
+INFO: Analysis of https://github.com/tPJustinCheran/minesweeper (main) completed!
+Dec 05, 2026 4:56:11 AM reposense.report.ReportGenerator analyzeRepos
+INFO: [8/9] Analyzing https://github.com/jimmy-neu/CS2103DE-TP-Group-4 (main)...
+Dec 05, 2026 4:56:11 AM reposense.report.ReportGenerator updateRepoConfig
+INFO: https://github.com/jimmy-neu/CS2103DE-TP-Group-4 (main) does not contain a standalone config file.
+Dec 05, 2026 4:56:11 AM reposense.report.ReportGenerator updateAuthorList
+INFO: https://github.com/jimmy-neu/CS2103DE-TP-Group-4 (main) has no authors specified, using all authors by default.
+Dec 05, 2026 4:56:11 AM reposense.authorship.FileInfoExtractor extractTextFileInfos
+INFO: Extracting relevant file info from https://github.com/jimmy-neu/CS2103DE-TP-Group-4 (main)...
+Dec 05, 2026 4:56:11 AM reposense.commits.CommitInfoExtractor extractCommitInfos
+INFO: Extracting commits info for https://github.com/JobApplications-Tracker/JobApps-Tracker (main)...
+Dec 05, 2026 4:56:11 AM reposense.commits.CommitInfoExtractor extractCommitInfos
+INFO: Extracting commits info for https://github.com/MediTrack-Group8/tp (main)...
+Dec 05, 2026 4:56:11 AM reposense.commits.CommitInfoAnalyzer analyzeCommits
+INFO: Analyzing commits info for https://github.com/JobApplications-Tracker/JobApps-Tracker (main)...
+Dec 05, 2026 4:56:11 AM reposense.report.ReportGenerator analyzeRepo
+INFO: Analysis of https://github.com/JobApplications-Tracker/JobApps-Tracker (main) completed!
+Dec 05, 2026 4:56:12 AM reposense.commits.CommitInfoAnalyzer analyzeCommits
+INFO: Analyzing commits info for https://github.com/MediTrack-Group8/tp (main)...
+Dec 05, 2026 4:56:12 AM reposense.report.ReportGenerator analyzeRepos
+INFO: [9/9] Analyzing https://github.com/cs2103de-tp/MapsAroundYou (main)...
+Dec 05, 2026 4:56:12 AM reposense.report.ReportGenerator analyzeRepo
+INFO: Analysis of https://github.com/MediTrack-Group8/tp (main) completed!
+Dec 05, 2026 4:56:12 AM reposense.commits.CommitInfoExtractor extractCommitInfos
+INFO: Extracting commits info for https://github.com/jimmy-neu/CS2103DE-TP-Group-4 (main)...
+Dec 05, 2026 4:56:12 AM reposense.report.ReportGenerator updateRepoConfig
+INFO: https://github.com/cs2103de-tp/MapsAroundYou (main) does not contain a standalone config file.
+Dec 05, 2026 4:56:12 AM reposense.report.ReportGenerator updateAuthorList
+INFO: https://github.com/cs2103de-tp/MapsAroundYou (main) has no authors specified, using all authors by default.
+Dec 05, 2026 4:56:12 AM reposense.authorship.FileInfoExtractor extractTextFileInfos
+INFO: Extracting relevant file info from https://github.com/cs2103de-tp/MapsAroundYou (main)...
+Dec 05, 2026 4:56:12 AM reposense.commits.CommitInfoAnalyzer analyzeCommits
+INFO: Analyzing commits info for https://github.com/jimmy-neu/CS2103DE-TP-Group-4 (main)...
+Dec 05, 2026 4:56:12 AM reposense.report.ReportGenerator analyzeRepo
+INFO: Analysis of https://github.com/jimmy-neu/CS2103DE-TP-Group-4 (main) completed!
+Dec 05, 2026 4:56:12 AM reposense.commits.CommitInfoExtractor extractCommitInfos
+INFO: Extracting commits info for https://github.com/CS2103DE-Group-2/restaurant-review (main)...
+Dec 05, 2026 4:56:12 AM reposense.commits.CommitInfoAnalyzer analyzeCommits
+INFO: Analyzing commits info for https://github.com/CS2103DE-Group-2/restaurant-review (main)...
+Dec 05, 2026 4:56:12 AM reposense.report.ReportGenerator analyzeRepo
+INFO: Analysis of https://github.com/CS2103DE-Group-2/restaurant-review (main) completed!
+Dec 05, 2026 4:56:13 AM reposense.commits.CommitInfoExtractor extractCommitInfos
+INFO: Extracting commits info for https://github.com/cs2103de-tp/MapsAroundYou (main)...
+Dec 05, 2026 4:56:13 AM reposense.commits.CommitInfoAnalyzer analyzeCommits
+INFO: Analyzing commits info for https://github.com/cs2103de-tp/MapsAroundYou (main)...
+Dec 05, 2026 4:56:13 AM reposense.report.ReportGenerator analyzeRepo
+INFO: Analysis of https://github.com/cs2103de-tp/MapsAroundYou (main) completed!
+Dec 05, 2026 4:56:13 AM reposense.report.ReportGenerator generateReposReport
+INFO: The report is generated at /home/runner/work/tp-code-dashboard/tp-code-dashboard/reposense-report/reposense-report
+Dec 05, 2026 4:56:13 AM reposense.RepoSense main
+INFO: Elapsed processing time: 6.42 second(s)
